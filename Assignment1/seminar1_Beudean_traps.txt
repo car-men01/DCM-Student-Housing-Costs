@@ -1,0 +1,39 @@
+TRAPS - seminar1_Beudean_raw.csv / sheet 'raw'
+Row numbers = spreadsheet / CSV line numbers (header is line 1; first data row is 2; last data row is 67).
+
+1. column: listing_id | trap type: identifier with leading zeros (partial / inconsistent padding) | rows affected (total 2):
+     - leading zeros, 5-digit ('00002'): 1 row(s): 3
+     - leading zeros, 3-digit ('005'): 1 row(s): 6
+2. column: date_collected | trap type: date in two formats | rows affected (total 26):
+     - format dd.mm.yyyy (18.12.2026 vs ISO 2026-12-18): 26 row(s): 3, 6, 8, 11, 13, 16, 19, 21, 24, 26, 29, 31, 34, 37, 39, 42, 44, 47, 49, 52, 54, 57, 60, 62, 65, 67
+3. column: distance_campus_km | trap type: mixed decimal separators and missing values written in different ways | rows affected (total 23):
+     - decimal comma (e.g. 3,4 instead of 3.4): 14 row(s): 2, 4, 5, 7, 10, 12, 15, 18, 23, 27, 36, 46, 53, 63
+     - missing written as empty cell: 3 row(s): 14, 32, 56
+     - missing written as 'n/a': 3 row(s): 20, 43, 61
+     - missing written as '-': 3 row(s): 28, 50, 64
+4. column: area_sqm | trap type: missing values written in different ways and decimal comma | rows affected (total 8):
+     - decimal comma ('52,43' instead of 52.43): 1 row(s): 59
+     - missing written as empty cell: 3 row(s): 9, 27, 58
+     - missing written as 'n/a': 2 row(s): 22, 45
+     - missing written as '-': 2 row(s): 35, 52
+5. column: neighbourhood | trap type: inconsistent spelling | rows affected (total 25):
+     - variant 'bulgaria' for 'Bulgaria': 1 row(s): 21
+     - variant 'Buna Ziua' for 'Bună Ziua': 2 row(s): 6, 67
+     - variant 'buna ziua' for 'Bună Ziua': 1 row(s): 42
+     - variant 'Centru ' for 'Centru' (trailing space): 1 row(s): 28
+     - variant 'centru' for 'Centru': 1 row(s): 3
+     - variant 'Dambul Rotund' for 'Dâmbul Rotund': 1 row(s): 18
+     - variant 'europa' for 'Europa': 1 row(s): 39
+     - variant 'Gheorgheni ' for 'Gheorgheni' (trailing space): 1 row(s): 50
+     - variant 'gheorgheni' for 'Gheorgheni': 2 row(s): 7, 38
+     - variant 'gruia' for 'Gruia': 1 row(s): 48
+     - variant 'iris' for 'Iris': 1 row(s): 16
+     - variant 'Manastur' for 'Mănăștur': 1 row(s): 26
+     - variant 'manastur' for 'Mănăștur': 1 row(s): 22
+     - variant 'Marasti' for 'Mărăști': 2 row(s): 13, 62
+     - variant 'Mărăşti' for 'Mărăști' (cedilla ş U+015F instead of comma-below ș U+0219): 2 row(s): 30, 47
+     - variant 'marasti' for 'Mărăști': 1 row(s): 33
+     - variant 'plopilor' for 'Plopilor': 1 row(s): 36
+     - variant 'zorilor' for 'Zorilor': 2 row(s): 14, 25
+     - variant 'Intre Lacuri' for 'Între Lacuri': 1 row(s): 55
+     - variant 'intre lacuri' for 'Între Lacuri': 1 row(s): 29

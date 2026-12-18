@@ -1,0 +1,67 @@
+listing_id;source;date_collected;neighbourhood;rent_eur;distance_campus_km;area_sqm
+1;storia;2026-12-18;Europa;550;3,4;56
+00002;storia;18.12.2026;centru;600;0.65;50
+3;storia;2026-12-18;Gruia;330;2,1;28
+4;storia;2026-12-18;Borhanci;1000;4,5;70
+005;storia;18.12.2026;Buna Ziua;550;2.9;65
+6;storia;2026-12-18;gheorgheni;500;2,4;51
+7;storia;18.12.2026;Zorilor;500;2;53
+8;storia;2026-12-18;Gheorgheni;380;2.4;
+9;storia;2026-12-18;Centru;650;0,65;60
+10;storia;18.12.2026;Centru;650;0.65;58
+11;storia;2026-12-18;Europa;550;3,4;60
+12;storia;18.12.2026;Marasti;650;2.8;70
+13;storia;2026-12-18;zorilor;500;;50
+14;storia;2026-12-18;Gruia;800;2,1;87
+15;storia;18.12.2026;iris;470;4.4;42
+16;storia;2026-12-18;Centru;600;0.65;40
+17;storia;2026-12-18;Dambul Rotund;750;3,8;55
+18;storia;18.12.2026;Bună Ziua;540;2.9;81
+19;storia;2026-12-18;Dâmbul Rotund;1100;n/a;72
+20;storia;18.12.2026;bulgaria;599;4;60
+21;storia;2026-12-18;manastur;500;3.8;n/a
+22;storia;2026-12-18;Mănăștur;420;3,8;53
+23;storia;18.12.2026;Mănăștur;520;3.8;60
+24;storia;2026-12-18;zorilor;500;2;54
+25;storia;18.12.2026;Manastur;350;3.8;30
+26;storia;2026-12-18;Centru;850;0,65;
+27;storia;2026-12-18;Centru ;490;-;27
+28;storia;18.12.2026;intre lacuri;599;3.6;70
+29;storia;2026-12-18;Mărăşti;320;2.8;38
+30;storia;18.12.2026;Bună Ziua;520;2.9;55
+31;storia;2026-12-18;Mărăști;630;;40
+32;storia;2026-12-18;marasti;600;2.8;52
+33;storia;18.12.2026;Mănăștur;300;3.8;23
+34;storia;2026-12-18;Mănăștur;450;3.8;-
+35;storia;2026-12-18;plopilor;520;2,6;65
+36;storia;18.12.2026;Zorilor;530;2;58
+37;storia;2026-12-18;gheorgheni;550;2.4;65
+38;storia;18.12.2026;europa;550;3.4;32
+39;storia;2026-12-18;Mănăștur;390;3.8;40
+40;storia;2026-12-18;Mărăști;600;2.8;63
+41;storia;18.12.2026;buna ziua;400;2.9;40
+42;storia;2026-12-18;Centru;1190;n/a;68
+43;storia;18.12.2026;Iris;750;4.4;70
+44;storia;2026-12-18;Plopilor;720;2.6;n/a
+45;storia;2026-12-18;Mănăștur;360;3,8;40
+46;storia;18.12.2026;Mărăşti;500;2.8;56
+47;storia;2026-12-18;gruia;650;2.1;50
+48;storia;18.12.2026;Gheorgheni;450;2.4;44
+49;storia;2026-12-18;Gheorgheni ;530;-;50
+50;storia;2026-12-18;Bulgaria;580;4;45
+51;storia;18.12.2026;Gheorgheni;320;2.4;-
+52;storia;2026-12-18;Europa;750;3,4;60
+53;storia;18.12.2026;Gheorgheni;735;2.4;100
+54;storia;2026-12-18;Intre Lacuri;780;3.6;61
+55;storia;2026-12-18;Centru;500;;62
+56;storia;18.12.2026;Bună Ziua;600;2.9;57
+57;storia;2026-12-18;Zorilor;850;2;
+58;storia;2026-12-18;Bună Ziua;650;2.9;52,43
+59;storia;18.12.2026;Gheorgheni;550;2.4;54
+60;storia;2026-12-18;Mărăști;200;n/a;11
+61;storia;18.12.2026;Marasti;650;2.8;54
+62;storia;2026-12-18;Gheorgheni;550;2,4;55
+63;storia;2026-12-18;Mărăști;480;-;50
+64;storia;18.12.2026;Gheorgheni;550;2.4;53
+65;storia;2026-12-18;Mărăști;550;2.8;53
+66;storia;18.12.2026;Buna Ziua;550;2.9;56
