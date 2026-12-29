@@ -1,0 +1,220 @@
+{
+  "name": "combined_weather_hicp_daily",
+  "title": "Cluj-Napoca daily weather (Open-Meteo) joined with Romania monthly HICP (Eurostat)",
+  "primaryKey": [
+    "date_utc"
+  ],
+  "fields": [
+    {
+      "name": "date_utc",
+      "type": "date",
+      "unit": "YYYY-MM-DD",
+      "description": "Calendar day (UTC)",
+      "source": "Open-Meteo API",
+      "constraints": {
+        "required": true,
+        "minimum": "2024-01-01",
+        "maximum": "2026-12-31"
+      }
+    },
+    {
+      "name": "year_month",
+      "type": "string",
+      "unit": "YYYY-MM",
+      "description": "Year-month join key",
+      "source": "Derived from date_utc",
+      "constraints": {
+        "required": true,
+        "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+      }
+    },
+    {
+      "name": "temp_mean_c",
+      "type": "number",
+      "unit": "°C",
+      "description": "Daily mean 2 m air temperature",
+      "source": "Open-Meteo API",
+      "constraints": {
+        "required": true,
+        "minimum": -40,
+        "maximum": 50
+      }
+    },
+    {
+      "name": "temp_min_c",
+      "type": "number",
+      "unit": "°C",
+      "description": "Daily minimum 2 m air temperature",
+      "source": "Open-Meteo API",
+      "constraints": {
+        "required": true,
+        "minimum": -40,
+        "maximum": 50
+      }
+    },
+    {
+      "name": "temp_max_c",
+      "type": "number",
+      "unit": "°C",
+      "description": "Daily maximum 2 m air temperature",
+      "source": "Open-Meteo API",
+      "constraints": {
+        "required": true,
+        "minimum": -40,
+        "maximum": 50
+      }
+    },
+    {
+      "name": "rh_mean_pct",
+      "type": "number",
+      "unit": "%",
+      "description": "Daily mean relative humidity",
+      "source": "Open-Meteo API",
+      "constraints": {
+        "required": true,
+        "minimum": 0,
+        "maximum": 100
+      }
+    },
+    {
+      "name": "precip_sum_mm",
+      "type": "number",
+      "unit": "mm",
+      "description": "Daily total precipitation",
+      "source": "Open-Meteo API",
+      "constraints": {
+        "required": true,
+        "minimum": 0,
+        "maximum": 300
+      }
+    },
+    {
+      "name": "wind_max_kmh",
+      "type": "number",
+      "unit": "km/h",
+      "description": "Daily maximum 10 m wind speed",
+      "source": "Open-Meteo API",
+      "constraints": {
+        "required": true,
+        "minimum": 0,
+        "maximum": 200
+      }
+    },
+    {
+      "name": "hdd_18",
+      "type": "number",
+      "unit": "°C·day",
+      "description": "Heating degree days, base 18 °C",
+      "source": "Derived (Open-Meteo)",
+      "constraints": {
+        "required": true,
+        "minimum": 0,
+        "maximum": 60
+      }
+    },
+    {
+      "name": "hours_observed",
+      "type": "integer",
+      "unit": "hours",
+      "description": "Hourly observations counted in day",
+      "source": "Derived (Open-Meteo)",
+      "constraints": {
+        "required": true,
+        "minimum": 1,
+        "maximum": 24
+      }
+    },
+    {
+      "name": "geo",
+      "type": "string",
+      "unit": "code",
+      "description": "Country code (RO = Romania)",
+      "source": "Eurostat prc_hicp_minr",
+      "constraints": {
+        "enum": [
+          "RO"
+        ]
+      }
+    },
+    {
+      "name": "hicp_unit",
+      "type": "string",
+      "unit": "code",
+      "description": "Index base (I25: 2025=100)",
+      "source": "Eurostat prc_hicp_minr",
+      "constraints": {
+        "enum": [
+          "I25"
+        ]
+      }
+    },
+    {
+      "name": "hicp_cp00_all",
+      "type": "number",
+      "unit": "index (2025=100)",
+      "description": "All-items HICP (TOTAL)",
+      "source": "Eurostat prc_hicp_minr",
+      "constraints": {
+        "minimum": 50,
+        "maximum": 250
+      }
+    },
+    {
+      "name": "hicp_cp041_rent",
+      "type": "number",
+      "unit": "index (2025=100)",
+      "description": "Actual rentals HICP (CP041)",
+      "source": "Eurostat prc_hicp_minr",
+      "constraints": {
+        "minimum": 50,
+        "maximum": 250
+      }
+    },
+    {
+      "name": "hicp_cp045_energy",
+      "type": "number",
+      "unit": "index (2025=100)",
+      "description": "Electricity, gas & fuels HICP (CP045)",
+      "source": "Eurostat prc_hicp_minr",
+      "constraints": {
+        "minimum": 50,
+        "maximum": 250
+      }
+    },
+    {
+      "name": "hicp_matched",
+      "type": "boolean",
+      "unit": "bool",
+      "description": "True if row matched an HICP month",
+      "source": "Derived (Part 5 join)",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "source_weather",
+      "type": "string",
+      "unit": "label",
+      "description": "Weather provenance tag",
+      "source": "Derived (Part 5)",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "open-meteo-archive-v1"
+        ]
+      }
+    },
+    {
+      "name": "source_hicp",
+      "type": "string",
+      "unit": "label",
+      "description": "HICP provenance tag",
+      "source": "Derived (Part 5)",
+      "constraints": {
+        "enum": [
+          "eurostat-prc_hicp_minr-I25"
+        ]
+      }
+    }
+  ]
+}
